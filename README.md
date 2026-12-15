@@ -1,4 +1,14 @@
-# Indus Hospital Database SQL Project: Optimizing Healthcare Data Management
+# Indus Hospital · Relational database design
+
+Start with the entity relationship diagram, then compare each relationship with the SQL definitions. The PDF provides a reading copy. Review database creation statements in an isolated development database.
+
+[Portfolio](https://khurraminsights.github.io/Portfolio-/) · [Project index](https://github.com/khurraminsights/Portfolio-)
+
+## Project files
+
+- [Hospital_database.sql](./Hospital_database.sql)
+- [EERD (Relational Model).PNG](./EERD%20%28Relational%20Model%29.PNG)
+- [Hospital_database.pdf](./Hospital_database.pdf)
 
 ![indus](https://github.com/user-attachments/assets/06a18410-fd3a-4cd5-b851-3ef39ff71100)
 
@@ -38,4 +48,3 @@ Key SQL Skills Demonstrated:
 Value Added:
 
 This project showcases the ability to manage complex healthcare databases, extract actionable insights, and support hospital operations with data-driven solutions. It is a step toward enhancing healthcare management through SQL expertise.
-
