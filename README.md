@@ -1,50 +1,38 @@
-# Indus Hospital · Relational database design
+# Indus Hospital | Healthcare Relational Database & SQL Reporting
 
-Start with the entity relationship diagram, then compare each relationship with the SQL definitions. The PDF provides a reading copy. Review database creation statements in an isolated development database.
+**SQL Server · Relational database modeling · Primary/foreign keys · Multi-table reporting**
 
-[Portfolio](https://khurraminsights.github.io/Portfolio-/) · [Project index](https://github.com/khurraminsights/Portfolio-)
+An independent healthcare-themed SQL portfolio exercise. It models common hospital entities and demonstrates operational reporting questions using relational queries. It is not an official hospital database, medical dataset or production system.
+
+![Healthcare database project preview](https://github.com/user-attachments/assets/06a18410-fd3a-4cd5-b851-3ef39ff71100)
 
 ## Project files
 
-- [Hospital_database.sql](./Hospital_database.sql)
-- [EERD (Relational Model).PNG](./EERD%20%28Relational%20Model%29.PNG)
-- [Hospital_database.pdf](./Hospital_database.pdf)
+- [Hospital database SQL](./Hospital_database.sql) — schema, example records and queries.
+- [Entity relationship diagram](./EERD%20%28Relational%20Model%29.PNG) — relational design.
+- [Project PDF](./Hospital_database.pdf) — reference document.
 
-![indus](https://github.com/user-attachments/assets/06a18410-fd3a-4cd5-b851-3ef39ff71100)
+## Data model
 
-The Indus Hospital Database SQL Project demonstrates the effective use of SQL to manage, analyze, and extract meaningful insights from healthcare data. 
-This project focuses on building and querying a hospital database to facilitate data-driven decisions and enhance operational efficiency.
+The script defines departments, workers, doctors, staff, cafeterias, patients, bills, medications, prescriptions, diagnoses, tests and doctor-patient relationships. Primary and foreign keys illustrate entity integrity; a linking table supports doctor-patient associations.
 
+## Reporting questions
 
-Project Highlights:
+- Associate practitioners with diagnoses and departments using joins.
+- Review prescribed-medication relationships while preserving patients without medication records via LEFT JOIN.
+- Summarize recorded worker salaries.
+- Explore cafeteria staff assignments and food-service categories.
+- Calculate descriptive patient age summaries in the demonstration database.
 
-Comprehensive Patient and Doctor Analysis:
+## SQL techniques
 
-   Identified doctors treating specific illnesses (e.g., diabetes and anemia).
-   Retrieved patient details, including contact information, diagnoses, and prescribed medications.
-   
-Operational and Financial Insights:
+`CREATE TABLE`, foreign keys, constraints, `INNER JOIN`, `LEFT JOIN`, `WHERE`, `SUM` and `AVG`.
 
-    Calculated total salary expenditures for hospital workers.
-    Analyzed cafeteria operations, staff assignments, and food services.
+## Data quality and safe review
 
-Advanced Querying Techniques:
+The diagnosis table uses illness as its primary key, which cannot naturally accommodate multiple diagnoses of the same illness. A production design should use a distinct diagnosis-event identifier. Similarly, the composite doctor-patient key models the relationship, not repeated visit events. The original design is educational. Use aggregate or de-identified reporting; do not expose patient contact details or any real identifiable health information.
 
-    Joined multiple tables to retrieve relevant healthcare insights, including patient diagnosis, prescribed medications, and doctor qualifications.
-    Incorporated left joins to show comprehensive patient details, even when no medications were prescribed.
+Review the schema in an isolated SQL Server instance before executing it. Inspect constraints, sample inserts and join cardinalities; run sections in dependency order. No execution or production deployment is asserted. 
 
-Performance Metrics:
-
-   Found the average age of patients diagnosed with specific illnesses (e.g., flu).
-   
-   Retrieved staff job titles and their assigned roles in the cafeteria.
-
-Key SQL Skills Demonstrated:
-   Advanced JOINs (INNER, LEFT)
-   Aggregate functions (e.g., SUM, AVG)
-   Filtering and conditions using WHERE clauses
-   Data analysis and reporting for healthcare use cases
-
-Value Added:
-
-This project showcases the ability to manage complex healthcare databases, extract actionable insights, and support hospital operations with data-driven solutions. It is a step toward enhancing healthcare management through SQL expertise.
+---
+**Khurram Naveed** · [Portfolio](https://khurraminsights.github.io/Portfolio-/) · [LinkedIn](https://www.linkedin.com/in/khurram-naveed-0083851aa/) · [GitHub](https://github.com/khurraminsights)
